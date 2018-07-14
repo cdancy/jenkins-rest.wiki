@@ -12,7 +12,7 @@ At a high level, the steps to submit a job and track it to its completion are:
 1. Poll the `JobsApi` `buildInfo` method using the `QueueItem` build number. This returns a `BuildInfo` instance. When the `result` method no longer returns null, the build is done and the `result` method returns a string representing the build status (passed, failed, etc).
 
 A complete example is available in [RunningABuild.groovy](tracking-builds/RunningABuild.groovy).
-To run the example, you will need to place the [job.xml](tracking/builds/job.xml) file in the same folder as the `RunningABuild.groovy` script.
+To run the example, you will need to place the [job.xml](tracking-builds/job.xml) file in the same folder as the `RunningABuild.groovy` script.
 
 With a live instance of Jenkins running, the example can be executed like so:
 
