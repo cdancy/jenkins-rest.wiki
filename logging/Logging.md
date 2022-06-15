@@ -46,7 +46,7 @@ Pass this configuration file to the application using the `JAVA_OPTS` environmen
 Using the above groovy script, pass the configuration file like so:
 
 ```bash
-groovy -D-Dlogback.configurationFile=logback.xml script.groovy
+groovy -Dlogback.configurationFile=logback.xml script.groovy
 ```
 
 For more on how to configure logback, please see the [logback manual](https://logback.qos.ch/manual/configuration.html#cumulative).
